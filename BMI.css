@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.BMI {
+  background: pink;
+  padding: 10px 30px;
+  border-radius: 20px;
+  width: 300px;
+}
+
+p {
+  margin-bottom: 5px;
+  margin-right: 20px;
+  font-weight: bold;
+}
+
+input {
+  margin: 8px 0;
+  padding: 8px;
+  width: 100%;
+  border-radius: 10px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px;
+  width: 100%;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#result {
+  font-weight: bold;
+  font-size: 20px;
+  color: #333;
+}
